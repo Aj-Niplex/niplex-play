@@ -1,0 +1,46 @@
+NiPlex Play Source-Available Non-Commercial & Personal Self-Hosting License (v1.0)
+
+Copyright (c) 2026 Adarsh Jaiswal (NiPlex). All rights reserved.
+
+NOTE: This is a Source-Available license (not an OSI-approved Open Source license).
+
+1. Permitted Uses (Free for Individuals & Contributors)
+Subject to the terms below, any individual is granted a non-exclusive, worldwide,
+royalty-free license to:
+  (a) View, copy, fork, study, and modify the source code of this Software;
+  (b) Contribute bug fixes, documentation, and pull requests back to this repository; and
+  (c) Run and self-host the Software strictly for your own personal, non-commercial use
+      (including on localhost:2112 or a private personal deployment used solely by you
+      across your own devices).
+
+2. Restricted Uses (Prior Written Approval Required)
+Without prior written permission or a commercial/hosting license from the Copyright Holder
+(Adarsh Jaiswal / NiPlex), you may NOT:
+  (a) Commercial Use: Use, deploy, resell, monetize, or incorporate the Software (in whole
+      or in part) inside a commercial entity, company, agency, or revenue-generating service.
+  (b) Public or Shared Hosting: Operate or offer the Software as a public website, mirror,
+      SaaS, managed service, or shared multi-user instance for other people, organizations,
+      or the general public.
+
+3. Requesting Public Hosting or Commercial Permission
+To request permission for public/shared hosting or commercial use, review the Terms &
+Conditions at /selfhost/terms and contact the Copyright Holder directly:
+  - Email (Fast & Confirmed): aj-niplex@proton.me
+  - Email (Gmail):            adarsh.jaiswal.2112.aj@gmail.com
+  - GitHub:                   https://github.com/Aj-Niplex/niplex-play
+
+4. Attribution
+You must retain this copyright notice, this license file, and attribution to Adarsh Jaiswal
+(NiPlex) in all copies, forks, and personal deployments of the Software.
+
+5. Contributions
+By submitting a pull request to this repository, you agree that your contribution is
+licensed under this License so it may be maintained and distributed as part of NiPlex Play.
+
+6. Disclaimer of Warranty & Limitation of Liability
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED,
+INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR
+PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE
+FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT, OR
+OTHERWISE, ARISING FROM, OUT OF, OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
+DEALINGS IN THE SOFTWARE.
