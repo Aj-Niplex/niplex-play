@@ -1,6 +1,6 @@
 # agents.md — NiPlex Play
 
-Instructions for AI coding agents working on **NiPlex Play** (`private-niplex-play` and public source-available `niplex-play`).
+Instructions for AI coding agents working on **NiPlex Play** (source-available).
 
 ---
 
